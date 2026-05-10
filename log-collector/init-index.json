@@ -1,0 +1,19 @@
+{
+  "mappings": {
+    "properties": {
+      "level": {
+        "type": "keyword"
+      },
+      "message": {
+        "type": "text"
+      },
+      "timestamp": {
+        "type": "date",
+        "format": "yyyy-MM-dd HH:mm:ss||epoch_millis"
+      },
+      "source": {
+        "type": "keyword"
+      }
+    }
+  }
+}
